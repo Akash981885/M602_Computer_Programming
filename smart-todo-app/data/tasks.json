@@ -1,0 +1,30 @@
+[
+  {
+    "task_id": "15b2976b-a48c-4e4b-a0d3-356e222023af",
+    "title": "Development",
+    "description": "Python",
+    "due_date": "2026-03-11",
+    "due_time": "11:45",
+    "priority": "low",
+    "category": "work",
+    "status": "done",
+    "tags": [
+      "dev"
+    ],
+    "created_at": "2026-03-11T18:00:33.968900",
+    "updated_at": "2026-03-26T12:17:50.787147"
+  },
+  {
+    "task_id": "ba316595-232d-4f24-abe2-27d90b7efefb",
+    "title": "Python Programming classes",
+    "description": "Project",
+    "due_date": "2026-03-26",
+    "due_time": "10:30",
+    "priority": "high",
+    "category": "study",
+    "status": "pending",
+    "tags": [],
+    "created_at": "2026-03-26T12:16:52.827156",
+    "updated_at": "2026-03-26T12:16:52.827168"
+  }
+]
